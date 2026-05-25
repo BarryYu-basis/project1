@@ -1,5 +1,5 @@
 import random
-
+# test
 ROWS = 9
 COLS = 9
 MINES = 10
